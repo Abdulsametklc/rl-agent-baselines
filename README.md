@@ -1,13 +1,5 @@
 # 🤖 RL Agent Baselines
 
-**Reinforcement Learning ile Kendi Kendine Öğrenen Yapay Zeka Ajanları**
-
-<p align="center">
-  <img src="assets/rl_architecture.png" alt="RL Architecture" width="600"/>
-</p>
-
----
-
 ## 🎯 Proje Hakkında
 
 Bu proje, **Pekiştirmeli Öğrenme (Reinforcement Learning)** algoritmalarını kullanarak yapay zeka ajanları eğitir. Ajan, bir ortamda deneme-yanılma yoluyla en iyi stratejiyi öğrenir.
