@@ -81,12 +81,12 @@ Tıpkı bir bebeğin yürümeyi öğrenmesi gibi:
 
 ### Performans Tablosu
 
-| Algoritma | Konfigürasyon | Ortalama Ödül | Başarı Oranı |
-|-----------|---------------|---------------|--------------|
-| **PPO** | baseline | **500 / 500** | ✅ 100% |
-| **PPO** | high_lr | 500 / 500 | ✅ 100% |
-| **PPO** | low_gamma | 500 / 500 | ✅ 100% |
-| **DQN** | baseline | ~10 / 500 | ⏳ Öğreniyor |
+| Algoritma | Konfigürasyon | Ortalama Ödül | Eğitim Süresi |
+|-----------|---------------|---------------|---------------|
+| **PPO** | baseline | **500 / 500** ✅ | 50K timestep |
+| **PPO** | high_lr | 500 / 500 ✅ | 50K timestep |
+| **PPO** | low_gamma | 500 / 500 ✅ | 50K timestep |
+| **DQN** | baseline | 500 / 500 ✅ | 100K+ timestep |
 
 > **🏆 En İyi:** PPO Baseline (`lr=3e-4`, `gamma=0.99`, `n_steps=2048`)
 
