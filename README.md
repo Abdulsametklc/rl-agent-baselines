@@ -115,7 +115,7 @@ Tıpkı bir bebeğin yürümeyi öğrenmesi gibi:
 
 ```bash
 # 1. Klonla
-git clone https://github.com/kullanici/rl-agent-baselines.git
+git clone https://github.com/Abdulsametklc/rl-agent-baselines.git
 cd rl-agent-baselines
 
 # 2. Virtual environment oluştur
@@ -162,25 +162,4 @@ RL_Agent/
   <img src="https://img.shields.io/badge/Gymnasium-0.29+-green?logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Stable--Baselines3-2.2+-orange?logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorBoard-2.15+-red?logo=tensorflow&logoColor=white" />
-</p>
-
----
-
-## 📚 Daha Fazla Öğren
-
-- 📖 [Stable-Baselines3 Dokümantasyonu](https://stable-baselines3.readthedocs.io/)
-- 🎮 [Gymnasium Ortamları](https://gymnasium.farama.org/)
-- 🧠 [PPO Makalesi](https://arxiv.org/abs/1707.06347)
-- 🎯 [DQN Makalesi](https://arxiv.org/abs/1312.5602)
-
----
-
-## 📄 Lisans
-
-MIT License - Detaylar için [LICENSE](LICENSE) dosyasına bakın.
-
----
-
-<p align="center">
-  <b>⭐ Beğendiyseniz yıldız vermeyi unutmayın!</b>
 </p>
